@@ -4,7 +4,7 @@ CS student at Iowa State University, graduating December 2026. I speak Korean an
 
 ### Projects
 
-- [Research Frenzy](https://github.com/minwook616/research-frenzy): my senior design project, a Unity game about research methods. I worked on the UI in C#.
+- [Research Frenzy](https://github.com/minwook616/research-frenzy): my senior design project, a Unity minigame about research methods for Iowa State's EUReCA program. I worked on the UI in C#.
 - [5P](https://github.com/minwook616/5P): a community site for ISU students with a Korean dining menu. Live at [ia5p.com](https://ia5p.com).
 - [leetcode](https://github.com/minwook616/leetcode): Java practice
 
