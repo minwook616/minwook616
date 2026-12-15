@@ -1,16 +1,15 @@
-## Hi there 👋
+# Minwoo Kim
 
-<!--
-**minwook616/minwook616** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student at Iowa State University, graduating December 2026. I speak Korean and English.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Research Frenzy](https://github.com/minwook616/research-frenzy): my senior design project, a Unity game about research methods. I worked on the UI in C#.
+- [5P](https://github.com/minwook616/5P): a community site for ISU students with a Korean dining menu. Live at [ia5p.com](https://ia5p.com).
+- [leetcode](https://github.com/minwook616/leetcode): Java practice
+
+### What I use
+
+Python, C#, Java, JavaScript, SQL, FastAPI, React, MongoDB, Unity
+
+[LinkedIn](https://www.linkedin.com/in/minwoo-kim-9ab1b8311)
